@@ -12,8 +12,8 @@ replayability first.
 import os
 
 PITCH = """Name: One More Tide
-Hook: You are a crab with a metal detector looting a beach that reshuffles itself every time the tide rolls in.
-Core loop: Scuttle across the sand, dig up one buried object, and choose to sell it or wield it as a tool before the next wave hits.
+Hook: You are a crab with a metal detector, looting a beach that reshuffles itself every time the tide rolls in.
+Core loop: Scuttle across the sand, dig up one buried object, then choose: sell it, or wield it as a tool before the next wave hits.
 Why replay: Every tide buries a new mix of treasure, tools and hazards, and your growing collection of strange finds changes what the beach can offer on the next run."""
 
 
